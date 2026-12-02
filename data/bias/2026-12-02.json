@@ -1,0 +1,1635 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:36:47.735501+00:00",
+  "market_overview": "Daily market overview \u2014 Bullish: USDCHF, USDJPY, DXY, SPX500, USOIL; Bearish: EURUSD, GBPUSD, NZDUSD, USDCAD, XAUUSD, XAGUSD; Neutral/Ranging: AUDUSD. The US Dollar Index (DXY) is bullish, which supports USD strength \u2014 risk-off tone.",
+  "instruments": [
+    {
+      "symbol": "EURUSD",
+      "current_price": 1.086012,
+      "weekly_bias": "Bearish",
+      "daily_bias": "Bearish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:2 LL:4",
+      "last_bos": "Bearish BOS \u2013 close broke swing low 1.08844",
+      "swing_high": 1.127523,
+      "swing_low": 1.088435,
+      "equilibrium": 1.107979,
+      "premium_discount": "Discount",
+      "previous_day_high": 1.092657,
+      "previous_day_low": 1.085364,
+      "previous_week_high": 1.100594,
+      "previous_week_low": 1.088435,
+      "nearest_ob": {
+        "timestamp": "2026-11-19T00:00:00",
+        "high": 1.1012,
+        "low": 1.095638,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-12-01T00:00:00",
+        "top": 1.086602,
+        "bottom": 1.086484,
+        "ce": 1.086543,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 1.168552,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.16225,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.147171,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.146263,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.147842,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.157943,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.171234,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.165365,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.127015,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.127523,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.150086,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.132541,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.137877,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.135448,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.151278,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.156698,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.116233,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.111408,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.110951,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.088435,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bearish OB D1: 1.09564\u20131.10120",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, EURUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:2 ll:4. Price is currently below equilibrium (1.10798), placing it in a discount zone. Previous day high is 1.09266 and previous day low is 1.08536. Market structure: Bearish BOS \u2013 close broke swing low 1.08844. There is an unmitigated bearish order block between 1.09564 and 1.10120 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for EURUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "GBPUSD",
+      "current_price": 1.301338,
+      "weekly_bias": "Bearish",
+      "daily_bias": "Bearish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:3 LL:3",
+      "last_bos": "Price between swing high 1.31346 and swing low 1.30132",
+      "swing_high": 1.313456,
+      "swing_low": 1.301321,
+      "equilibrium": 1.307389,
+      "premium_discount": "Discount",
+      "previous_day_high": 1.309226,
+      "previous_day_low": 1.301202,
+      "previous_week_high": 1.314319,
+      "previous_week_low": 1.301321,
+      "nearest_ob": {
+        "timestamp": "2026-11-19T00:00:00",
+        "high": 1.317349,
+        "low": 1.310599,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-30T00:00:00",
+        "top": 1.309432,
+        "bottom": 1.309226,
+        "ce": 1.309329,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 1.346112,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.354463,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.350129,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.367503,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.357036,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.330672,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.328727,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.341742,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.350238,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.313456,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.332445,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.334312,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.327316,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.347618,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.347527,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.318218,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.318635,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.313853,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.301321,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "SSL at 1.30132",
+      "key_poi_label": "Bearish OB D1: 1.31060\u20131.31735",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, GBPUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:3 ll:3. Price is currently below equilibrium (1.30739), placing it in a discount zone. Previous day high is 1.30923 and previous day low is 1.30120. Market structure: Price between swing high 1.31346 and swing low 1.30132. There is an unmitigated bearish order block between 1.31060 and 1.31735 - a key POI for potential reaction. The draw on liquidity is: SSL at 1.30132. Overall, the daily bias for GBPUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "AUDUSD",
+      "current_price": 0.661463,
+      "weekly_bias": "Neutral",
+      "daily_bias": "Neutral",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:3 LL:4",
+      "last_bos": "Price between swing high 0.66807 and swing low 0.65598",
+      "swing_high": 0.66807,
+      "swing_low": 0.65598,
+      "equilibrium": 0.662025,
+      "premium_discount": "Equilibrium",
+      "previous_day_high": 0.66616,
+      "previous_day_low": 0.661,
+      "previous_week_high": 0.66807,
+      "previous_week_low": 0.65598,
+      "nearest_ob": {
+        "timestamp": "2026-11-23T00:00:00",
+        "high": 0.665779,
+        "low": 0.65997,
+        "kind": "bullish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-19T00:00:00",
+        "top": 0.67071,
+        "bottom": 0.668119,
+        "ce": 0.669414,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 0.72004,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.7089,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.7029,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.7207,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.7239,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.714,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.69902,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.701508,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.70678,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.66807,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.69801,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.68657,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.69073,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.69137,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.6924,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.71223,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.70866,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.69052,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.68954,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.65598,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "SSL at 0.65598",
+      "key_poi_label": "Bullish OB D1: 0.65997\u20130.66578",
+      "confidence": 5,
+      "narrative": "On the weekly timeframe, AUDUSD is showing a neutral bias with lh+ll (bearish) \u2013 lh:3 ll:4. Price is currently below equilibrium (0.66202), placing it in a equilibrium zone. Previous day high is 0.66616 and previous day low is 0.66100. Market structure: Price between swing high 0.66807 and swing low 0.65598. There is an unmitigated bullish order block between 0.65997 and 0.66578 - a key POI for potential reaction. The draw on liquidity is: SSL at 0.65598. Overall, the daily bias for AUDUSD is neutral (moderate, 5/10). No clear directional bias - wait for a structural shift or liquidity sweep."
+    },
+    {
+      "symbol": "NZDUSD",
+      "current_price": 0.542064,
+      "weekly_bias": "Bearish",
+      "daily_bias": "Bearish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:4 LL:4",
+      "last_bos": "Bearish BOS \u2013 close broke swing low 0.54346",
+      "swing_high": 0.550491,
+      "swing_low": 0.543461,
+      "equilibrium": 0.546976,
+      "premium_discount": "Discount",
+      "previous_day_high": 0.544962,
+      "previous_day_low": 0.542008,
+      "previous_week_high": 0.550491,
+      "previous_week_low": 0.543461,
+      "nearest_ob": {
+        "timestamp": "2026-11-18T00:00:00",
+        "high": 0.550582,
+        "low": 0.5484,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-30T00:00:00",
+        "top": 0.545881,
+        "bottom": 0.544962,
+        "ce": 0.545422,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 0.58638,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.572761,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.58733,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.590849,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.590681,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.598881,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.571089,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.56578,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.553422,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.550491,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.562759,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.567421,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.576299,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.582299,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.580339,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.558201,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.5567,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.55869,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.552892,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.543461,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bearish OB D1: 0.54840\u20130.55058",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, NZDUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently below equilibrium (0.54698), placing it in a discount zone. Previous day high is 0.54496 and previous day low is 0.54201. Market structure: Bearish BOS \u2013 close broke swing low 0.54346. There is an unmitigated bearish order block between 0.54840 and 0.55058 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for NZDUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "USDCAD",
+      "current_price": 1.4272,
+      "weekly_bias": "Bullish",
+      "daily_bias": "Bearish",
+      "structure_label": "HH+HL (Bullish) \u2013 HH:3 HL:3",
+      "last_bos": "Price between swing high 1.43738 and swing low 1.42072",
+      "swing_high": 1.43738,
+      "swing_low": 1.42072,
+      "equilibrium": 1.42905,
+      "premium_discount": "Discount",
+      "previous_day_high": 1.42881,
+      "previous_day_low": 1.42387,
+      "previous_week_high": 1.43738,
+      "previous_week_low": 1.42072,
+      "nearest_ob": {
+        "timestamp": "2026-11-24T00:00:00",
+        "high": 1.43681,
+        "low": 1.42906,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-24T00:00:00",
+        "top": 1.43109,
+        "bottom": 1.42934,
+        "ce": 1.430215,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 1.40237,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.42478,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.42383,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.41277,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.40795,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.39392,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.42925,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.42989,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.40673,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 1.43738,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 1.35504,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.37702,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.41506,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.4001,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.40012,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.37326,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.37605,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 1.39697,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.39302,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 1.42072,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "SSL at 1.42072",
+      "key_poi_label": "Bearish OB D1: 1.42906\u20131.43681",
+      "confidence": 5,
+      "narrative": "On the weekly timeframe, USDCAD is showing a bullish bias with hh+hl (bullish) \u2013 hh:3 hl:3. Price is currently below equilibrium (1.42905), placing it in a discount zone. Previous day high is 1.42881 and previous day low is 1.42387. Market structure: Price between swing high 1.43738 and swing low 1.42072. There is an unmitigated bearish order block between 1.42906 and 1.43681 - a key POI for potential reaction. The draw on liquidity is: SSL at 1.42072. Overall, the daily bias for USDCAD is bearish (moderate, 5/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "USDCHF",
+      "current_price": 0.84707,
+      "weekly_bias": "Bullish",
+      "daily_bias": "Bullish",
+      "structure_label": "HH+HL (Bullish) \u2013 HH:4 HL:2",
+      "last_bos": "Bullish BOS \u2013 close broke swing high 0.84428",
+      "swing_high": 0.84428,
+      "swing_low": 0.82858,
+      "equilibrium": 0.83643,
+      "premium_discount": "Premium",
+      "previous_day_high": 0.84813,
+      "previous_day_low": 0.83833,
+      "previous_week_high": 0.844,
+      "previous_week_low": 0.82858,
+      "nearest_ob": {
+        "timestamp": "2026-11-18T00:00:00",
+        "high": 0.84357,
+        "low": 0.84,
+        "kind": "bullish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-12-01T00:00:00",
+        "top": 0.84588,
+        "bottom": 0.84307,
+        "ce": 0.844475,
+        "kind": "bullish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 0.81504,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.82047,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.81353,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.81449,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.81559,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 0.82616,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.83819,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.83948,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.83128,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.84428,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 0.80588,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.7948,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.80619,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.8066,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.81831,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.82317,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.82188,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.81917,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 0.81289,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 0.82858,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bullish OB D1: 0.84000\u20130.84357",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, USDCHF is showing a bullish bias with hh+hl (bullish) \u2013 hh:4 hl:2. Price is currently above equilibrium (0.83643), placing it in a premium zone. Previous day high is 0.84813 and previous day low is 0.83833. Market structure: Bullish BOS \u2013 close broke swing high 0.84428. There is an unmitigated bullish order block between 0.84000 and 0.84357 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for USDCHF is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
+    },
+    {
+      "symbol": "USDJPY",
+      "current_price": 160.731995,
+      "weekly_bias": "Neutral",
+      "daily_bias": "Bullish",
+      "structure_label": "HH+HL (Bullish) \u2013 HH:2 HL:4",
+      "last_bos": "Bullish BOS \u2013 close broke swing high 159.96600",
+      "swing_high": 159.966003,
+      "swing_low": 158.544998,
+      "equilibrium": 159.255501,
+      "premium_discount": "Premium",
+      "previous_day_high": 160.473999,
+      "previous_day_low": 159.505997,
+      "previous_week_high": 159.587006,
+      "previous_week_low": 158.664001,
+      "nearest_ob": {
+        "timestamp": "2026-08-31T23:00:00",
+        "high": 160.201996,
+        "low": 159.639008,
+        "kind": "bullish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-12-01T00:00:00",
+        "top": 160.675995,
+        "bottom": 159.764008,
+        "ce": 160.220001,
+        "kind": "bullish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 159.776993,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 160.382996,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.996002,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.440994,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.942001,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.591995,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.244003,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 158.649002,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 160.175995,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 159.966003,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 155.255997,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 156.830994,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 158.052002,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 152.897003,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 156.395004,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 157.554993,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 156.095993,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 156.966003,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 157.419006,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 158.544998,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bullish OB D1: 159.63901\u2013160.20200",
+      "confidence": 5,
+      "narrative": "On the weekly timeframe, USDJPY is showing a neutral bias with hh+hl (bullish) \u2013 hh:2 hl:4. Price is currently above equilibrium (159.25550), placing it in a premium zone. Previous day high is 160.47400 and previous day low is 159.50600. Market structure: Bullish BOS \u2013 close broke swing high 159.96600. There is an unmitigated bullish order block between 159.63901 and 160.20200 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for USDJPY is bullish (moderate, 5/10). Look for buys from discount POIs during London or NY killzone."
+    },
+    {
+      "symbol": "DXY",
+      "current_price": 104.728996,
+      "weekly_bias": "Bullish",
+      "daily_bias": "Bullish",
+      "structure_label": "HH+HL (Bullish) \u2013 HH:3 HL:3",
+      "last_bos": "Bullish BOS \u2013 close broke swing high 104.53000",
+      "swing_high": 104.529999,
+      "swing_low": 103.480003,
+      "equilibrium": 104.005001,
+      "premium_discount": "Premium",
+      "previous_day_high": 104.589996,
+      "previous_day_low": 103.989998,
+      "previous_week_high": 104.529999,
+      "previous_week_low": 103.480003,
+      "nearest_ob": {
+        "timestamp": "2026-11-20T05:00:00",
+        "high": 103.949997,
+        "low": 103.580002,
+        "kind": "bullish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-13T05:00:00",
+        "top": 103.330002,
+        "bottom": 103.239998,
+        "ce": 103.285,
+        "kind": "bullish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 101.800003,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 101.599998,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 101.330002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 101.639999,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 100.080002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 99.860001,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 102.540001,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 102.949997,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 102.489998,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 104.529999,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 100.559998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 100.349998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 99.419998,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 99.400002,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 98.559998,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 98.599998,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 101.449997,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 101.099998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 103.480003,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bullish OB D1: 103.58000\u2013103.95000",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, DXY is showing a bullish bias with hh+hl (bullish) \u2013 hh:3 hl:3. Price is currently above equilibrium (104.00500), placing it in a premium zone. Previous day high is 104.59000 and previous day low is 103.99000. Market structure: Bullish BOS \u2013 close broke swing high 104.53000. There is an unmitigated bullish order block between 103.58000 and 103.95000 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for DXY is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
+    },
+    {
+      "symbol": "SPX500",
+      "current_price": 7404.200195,
+      "weekly_bias": "Bullish",
+      "daily_bias": "Bullish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:5 LL:4",
+      "last_bos": "Price between swing high 7652.75977 and swing low 6882.66016",
+      "swing_high": 7652.759766,
+      "swing_low": 6882.660156,
+      "equilibrium": 7267.709961,
+      "premium_discount": "Premium",
+      "previous_day_high": 7372.700195,
+      "previous_day_low": 7304.939941,
+      "previous_week_high": 7304.100098,
+      "previous_week_low": 6970.109863,
+      "nearest_ob": null,
+      "nearest_fvg": {
+        "timestamp": "2026-11-30T05:00:00",
+        "top": 7350.22998,
+        "bottom": 7304.100098,
+        "ce": 7327.165039,
+        "kind": "bullish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 7816.700195,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7771.47998,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7756.759766,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7782.189941,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7844.52002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 7821.669922,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7770.399902,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7758.430176,
+          "kind": "BSL",
+          "equal": true
+        },
+        {
+          "price": 7715.569824,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 7652.759766,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 7313.919922,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 7638.169922,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 7611.200195,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 7507.77002,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 7616.779785,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 7631.77002,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 7612.069824,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 7527.560059,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 7350.350098,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 6882.660156,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "BSL at 7652.75977",
+      "key_poi_label": "Bullish FVG D1: 7304.10010\u20137350.22998",
+      "confidence": 7,
+      "narrative": "On the weekly timeframe, SPX500 is showing a bullish bias with lh+ll (bearish) \u2013 lh:5 ll:4. Price is currently above equilibrium (7267.70996), placing it in a premium zone. Previous day high is 7372.70020 and previous day low is 7304.93994. Market structure: Price between swing high 7652.75977 and swing low 6882.66016. A bullish fair value gap exists between 7304.10010 and 7350.22998 (CE: 7327.16504) - price may seek to fill this imbalance. The draw on liquidity is: BSL at 7652.75977. Overall, the daily bias for SPX500 is bullish (high-confidence, 7/10). Look for buys from discount POIs during London or NY killzone."
+    },
+    {
+      "symbol": "XAUUSD",
+      "current_price": 3623.899902,
+      "weekly_bias": "Bearish",
+      "daily_bias": "Bearish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:4 LL:4",
+      "last_bos": "Price between swing high 4157.70020 and swing low 3425.19995",
+      "swing_high": 4157.700195,
+      "swing_low": 3425.199951,
+      "equilibrium": 3791.450073,
+      "premium_discount": "Discount",
+      "previous_day_high": 3731.300049,
+      "previous_day_low": 3634.600098,
+      "previous_week_high": 3691.0,
+      "previous_week_low": 3425.199951,
+      "nearest_ob": {
+        "timestamp": "2026-10-27T04:00:00",
+        "high": 4079.399902,
+        "low": 4001.600098,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-18T05:00:00",
+        "top": 3839.199951,
+        "bottom": 3759.5,
+        "ce": 3799.349976,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 4215.5,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4171.399902,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4509.100098,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4755.0,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4558.5,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4439.799805,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4259.0,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4242.299805,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4097.200195,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 4157.700195,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 3993.800049,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 4365.5,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 4329.200195,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 4273.299805,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 4143.100098,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 4091.199951,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 4095.0,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 3989.100098,
+          "kind": "SSL",
+          "equal": true
+        },
+        {
+          "price": 3879.300049,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 3425.199951,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "SSL at 3425.19995",
+      "key_poi_label": "Bearish OB D1: 4001.60010\u20134079.39990",
+      "confidence": 8,
+      "narrative": "On the weekly timeframe, XAUUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently below equilibrium (3791.45007), placing it in a discount zone. Previous day high is 3731.30005 and previous day low is 3634.60010. Market structure: Price between swing high 4157.70020 and swing low 3425.19995. There is an unmitigated bearish order block between 4001.60010 and 4079.39990 - a key POI for potential reaction. The draw on liquidity is: SSL at 3425.19995. Overall, the daily bias for XAUUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "XAGUSD",
+      "current_price": 43.200001,
+      "weekly_bias": "Bearish",
+      "daily_bias": "Bearish",
+      "structure_label": "LH+LL (Bearish) \u2013 LH:5 LL:5",
+      "last_bos": "Price between swing high 53.21000 and swing low 40.05200",
+      "swing_high": 53.209999,
+      "swing_low": 40.051998,
+      "equilibrium": 46.630999,
+      "premium_discount": "Discount",
+      "previous_day_high": 44.605,
+      "previous_day_low": 42.5,
+      "previous_week_high": 44.299999,
+      "previous_week_low": 40.051998,
+      "nearest_ob": {
+        "timestamp": "2026-11-02T05:00:00",
+        "high": 50.919998,
+        "low": 50.099998,
+        "kind": "bearish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-18T05:00:00",
+        "top": 47.105,
+        "bottom": 44.98,
+        "ce": 46.0425,
+        "kind": "bearish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 62.619999,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 60.019001,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 66.650002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 69.849998,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 71.160004,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 68.105003,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 66.940002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 61.615002,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 57.706001,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 53.209999,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 57.035,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 55.014999,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 57.224998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 63.119999,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 63.360001,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 63.02,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 58.915001,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 55.5,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 48.549999,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 40.051998,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "SSL at 40.05200",
+      "key_poi_label": "Bearish OB D1: 50.10000\u201350.92000",
+      "confidence": 7,
+      "narrative": "On the weekly timeframe, XAGUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:5 ll:5. Price is currently below equilibrium (46.63100), placing it in a discount zone. Previous day high is 44.60500 and previous day low is 42.50000. Market structure: Price between swing high 53.21000 and swing low 40.05200. There is an unmitigated bearish order block between 50.10000 and 50.92000 - a key POI for potential reaction. The draw on liquidity is: SSL at 40.05200. Overall, the daily bias for XAGUSD is bearish (high-confidence, 7/10). Look for sells from premium POIs during London or NY killzone."
+    },
+    {
+      "symbol": "USOIL",
+      "current_price": 86.169998,
+      "weekly_bias": "Bullish",
+      "daily_bias": "Bullish",
+      "structure_label": "Mixed structure \u2013 HH:3 HL:2 LH:2 LL:3",
+      "last_bos": "Price between swing high 89.64000 and swing low 79.07000",
+      "swing_high": 89.639999,
+      "swing_low": 79.07,
+      "equilibrium": 84.355,
+      "premium_discount": "Premium",
+      "previous_day_high": 84.849998,
+      "previous_day_low": 82.279999,
+      "previous_week_high": 86.599998,
+      "previous_week_low": 79.07,
+      "nearest_ob": {
+        "timestamp": "2026-08-18T04:00:00",
+        "high": 85.940002,
+        "low": 84.57,
+        "kind": "bullish",
+        "mitigated": false
+      },
+      "nearest_fvg": {
+        "timestamp": "2026-11-25T05:00:00",
+        "top": 82.57,
+        "bottom": 82.129997,
+        "ce": 82.349998,
+        "kind": "bullish",
+        "filled": false
+      },
+      "liquidity_levels": [
+        {
+          "price": 109.470001,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 97.0,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 93.5,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 86.870003,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 84.610001,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 89.0,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 106.75,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 110.480003,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 104.989998,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 89.639999,
+          "kind": "BSL",
+          "equal": false
+        },
+        {
+          "price": 86.349998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 67.040001,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 77.779999,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 74.239998,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 79.620003,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 88.709999,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 86.860001,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 96.260002,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 83.879997,
+          "kind": "SSL",
+          "equal": false
+        },
+        {
+          "price": 79.07,
+          "kind": "SSL",
+          "equal": false
+        }
+      ],
+      "draw_on_liquidity": "BSL at 86.87000",
+      "key_poi_label": "Bullish OB D1: 84.57000\u201385.94000",
+      "confidence": 7,
+      "narrative": "On the weekly timeframe, USOIL is showing a bullish bias with mixed structure \u2013 hh:3 hl:2 lh:2 ll:3. Price is currently above equilibrium (84.35500), placing it in a premium zone. Previous day high is 84.85000 and previous day low is 82.28000. Market structure: Price between swing high 89.64000 and swing low 79.07000. There is an unmitigated bullish order block between 84.57000 and 85.94000 - a key POI for potential reaction. The draw on liquidity is: BSL at 86.87000. Overall, the daily bias for USOIL is bullish (high-confidence, 7/10). Look for buys from discount POIs during London or NY killzone."
+    }
+  ]
+}
