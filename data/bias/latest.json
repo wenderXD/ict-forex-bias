@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T13:36:45.087891+00:00",
-  "market_overview": "Daily market overview \u2014 Bullish: AUDUSD, USDCAD, USDCHF, USDJPY, DXY, SPX500; Bearish: EURUSD, GBPUSD, NZDUSD, XAUUSD, XAGUSD; Neutral/Ranging: USOIL. The US Dollar Index (DXY) is bullish, which supports USD strength \u2014 risk-off tone.",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:04:40.190253+00:00",
+  "market_overview": "Daily market overview \u2014 Bullish: AUDUSD, USDCAD, USDCHF, USDJPY, DXY, SPX500, USOIL; Bearish: EURUSD, GBPUSD, NZDUSD, XAUUSD, XAGUSD. The US Dollar Index (DXY) is bullish, which supports USD strength \u2014 risk-off tone.",
   "instruments": [
     {
       "symbol": "EURUSD",
-      "current_price": 1.057753,
+      "current_price": 1.055186,
       "weekly_bias": "Bearish",
       "daily_bias": "Bearish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:3 LL:5",
@@ -14,10 +14,10 @@
       "swing_low": 1.066792,
       "equilibrium": 1.078117,
       "premium_discount": "Discount",
-      "previous_day_high": 1.06349,
-      "previous_day_low": 1.059704,
-      "previous_week_high": 1.072041,
-      "previous_week_low": 1.066462,
+      "previous_day_high": 1.060828,
+      "previous_day_low": 1.055108,
+      "previous_week_high": 1.071111,
+      "previous_week_low": 1.055108,
       "nearest_ob": {
         "timestamp": "2026-12-16T00:00:00",
         "high": 1.076542,
@@ -28,8 +28,8 @@
       "nearest_fvg": {
         "timestamp": "2026-12-30T00:00:00",
         "top": 1.063671,
-        "bottom": 1.061233,
-        "ce": 1.062452,
+        "bottom": 1.060828,
+        "ce": 1.06225,
         "kind": "bearish",
         "filled": false
       },
@@ -138,11 +138,11 @@
       "draw_on_liquidity": "No clear liquidity draw identified",
       "key_poi_label": "Bearish OB D1: 1.06733\u20131.07654",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, EURUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:3 ll:5. Price is currently below equilibrium (1.07812), placing it in a discount zone. Previous day high is 1.06349 and previous day low is 1.05970. Market structure: Bearish BOS \u2013 close broke swing low 1.06679. There is an unmitigated bearish order block between 1.06733 and 1.07654 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for EURUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, EURUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:3 ll:5. Price is currently below equilibrium (1.07812), placing it in a discount zone. Previous day high is 1.06083 and previous day low is 1.05511. Market structure: Bearish BOS \u2013 close broke swing low 1.06679. There is an unmitigated bearish order block between 1.06733 and 1.07654 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for EURUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
     },
     {
       "symbol": "GBPUSD",
-      "current_price": 1.26968,
+      "current_price": 1.266689,
       "weekly_bias": "Bearish",
       "daily_bias": "Bearish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:3 LL:3",
@@ -151,10 +151,10 @@
       "swing_low": 1.273188,
       "equilibrium": 1.277735,
       "premium_discount": "Discount",
-      "previous_day_high": 1.273788,
-      "previous_day_low": 1.26989,
-      "previous_week_high": 1.282281,
-      "previous_week_low": 1.273188,
+      "previous_day_high": 1.273075,
+      "previous_day_low": 1.266272,
+      "previous_week_high": 1.280541,
+      "previous_week_low": 1.266272,
       "nearest_ob": {
         "timestamp": "2026-12-22T00:00:00",
         "high": 1.281099,
@@ -165,8 +165,8 @@
       "nearest_fvg": {
         "timestamp": "2026-12-30T00:00:00",
         "top": 1.274161,
-        "bottom": 1.272734,
-        "ce": 1.273448,
+        "bottom": 1.273075,
+        "ce": 1.273618,
         "kind": "bearish",
         "filled": false
       },
@@ -275,11 +275,11 @@
       "draw_on_liquidity": "No clear liquidity draw identified",
       "key_poi_label": "Bearish OB D1: 1.27442\u20131.28110",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, GBPUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:3 ll:3. Price is currently below equilibrium (1.27773), placing it in a discount zone. Previous day high is 1.27379 and previous day low is 1.26989. Market structure: Bearish BOS \u2013 close broke swing low 1.27319. There is an unmitigated bearish order block between 1.27442 and 1.28110 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for GBPUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, GBPUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:3 ll:3. Price is currently below equilibrium (1.27773), placing it in a discount zone. Previous day high is 1.27307 and previous day low is 1.26627. Market structure: Bearish BOS \u2013 close broke swing low 1.27319. There is an unmitigated bearish order block between 1.27442 and 1.28110 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for GBPUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
     },
     {
       "symbol": "AUDUSD",
-      "current_price": 0.64834,
+      "current_price": 0.647752,
       "weekly_bias": "Neutral",
       "daily_bias": "Bullish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:3 LL:5",
@@ -288,17 +288,11 @@
       "swing_low": 0.63771,
       "equilibrium": 0.64566,
       "premium_discount": "Premium",
-      "previous_day_high": 0.65059,
-      "previous_day_low": 0.646927,
-      "previous_week_high": 0.65361,
-      "previous_week_low": 0.64638,
-      "nearest_ob": {
-        "timestamp": "2026-12-18T00:00:00",
-        "high": 0.647861,
-        "low": 0.64444,
-        "kind": "bullish",
-        "mitigated": false
-      },
+      "previous_day_high": 0.649899,
+      "previous_day_low": 0.64702,
+      "previous_week_high": 0.65344,
+      "previous_week_low": 0.646927,
+      "nearest_ob": null,
       "nearest_fvg": {
         "timestamp": "2026-12-18T00:00:00",
         "top": 0.64638,
@@ -410,13 +404,13 @@
         }
       ],
       "draw_on_liquidity": "BSL at 0.65361",
-      "key_poi_label": "Bullish OB D1: 0.64444\u20130.64786",
-      "confidence": 5,
-      "narrative": "On the weekly timeframe, AUDUSD is showing a neutral bias with lh+ll (bearish) \u2013 lh:3 ll:5. Price is currently above equilibrium (0.64566), placing it in a premium zone. Previous day high is 0.65059 and previous day low is 0.64693. Market structure: Price between swing high 0.65361 and swing low 0.63771. There is an unmitigated bullish order block between 0.64444 and 0.64786 - a key POI for potential reaction. The draw on liquidity is: BSL at 0.65361. Overall, the daily bias for AUDUSD is bullish (moderate, 5/10). Look for buys from discount POIs during London or NY killzone."
+      "key_poi_label": "Bullish FVG D1: 0.64406\u20130.64638",
+      "confidence": 4,
+      "narrative": "On the weekly timeframe, AUDUSD is showing a neutral bias with lh+ll (bearish) \u2013 lh:3 ll:5. Price is currently above equilibrium (0.64566), placing it in a premium zone. Previous day high is 0.64990 and previous day low is 0.64702. Market structure: Price between swing high 0.65361 and swing low 0.63771. A bullish fair value gap exists between 0.64406 and 0.64638 (CE: 0.64522) - price may seek to fill this imbalance. The draw on liquidity is: BSL at 0.65361. Overall, the daily bias for AUDUSD is bullish (low-confidence, 4/10). Look for buys from discount POIs during London or NY killzone."
     },
     {
       "symbol": "NZDUSD",
-      "current_price": 0.533618,
+      "current_price": 0.531887,
       "weekly_bias": "Bearish",
       "daily_bias": "Bearish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:5 LL:4",
@@ -425,10 +419,10 @@
       "swing_low": 0.530667,
       "equilibrium": 0.535474,
       "premium_discount": "Discount",
-      "previous_day_high": 0.537889,
-      "previous_day_low": 0.534857,
+      "previous_day_high": 0.535292,
+      "previous_day_low": 0.532362,
       "previous_week_high": 0.54058,
-      "previous_week_low": 0.535212,
+      "previous_week_low": 0.532362,
       "nearest_ob": {
         "timestamp": "2026-12-03T00:00:00",
         "high": 0.54313,
@@ -437,10 +431,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-30T00:00:00",
-        "top": 0.536282,
-        "bottom": 0.535418,
-        "ce": 0.53585,
+        "timestamp": "2026-12-31T00:00:00",
+        "top": 0.534857,
+        "bottom": 0.532113,
+        "ce": 0.533485,
         "kind": "bearish",
         "filled": false
       },
@@ -549,11 +543,11 @@
       "draw_on_liquidity": "SSL at 0.53067",
       "key_poi_label": "Bearish OB D1: 0.53912\u20130.54313",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, NZDUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:5 ll:4. Price is currently below equilibrium (0.53547), placing it in a discount zone. Previous day high is 0.53789 and previous day low is 0.53486. Market structure: Price between swing high 0.54028 and swing low 0.53067. There is an unmitigated bearish order block between 0.53912 and 0.54313 - a key POI for potential reaction. The draw on liquidity is: SSL at 0.53067. Overall, the daily bias for NZDUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, NZDUSD is showing a bearish bias with lh+ll (bearish) \u2013 lh:5 ll:4. Price is currently below equilibrium (0.53547), placing it in a discount zone. Previous day high is 0.53529 and previous day low is 0.53236. Market structure: Price between swing high 0.54028 and swing low 0.53067. There is an unmitigated bearish order block between 0.53912 and 0.54313 - a key POI for potential reaction. The draw on liquidity is: SSL at 0.53067. Overall, the daily bias for NZDUSD is bearish (high-confidence, 8/10). Look for sells from premium POIs during London or NY killzone."
     },
     {
       "symbol": "USDCAD",
-      "current_price": 1.4444,
+      "current_price": 1.4464,
       "weekly_bias": "Bullish",
       "daily_bias": "Bullish",
       "structure_label": "HH+HL (Bullish) \u2013 HH:4 HL:3",
@@ -562,10 +556,10 @@
       "swing_low": 1.43111,
       "equilibrium": 1.43961,
       "premium_discount": "Premium",
-      "previous_day_high": 1.44433,
-      "previous_day_low": 1.4396,
-      "previous_week_high": 1.44264,
-      "previous_week_low": 1.43111,
+      "previous_day_high": 1.44472,
+      "previous_day_low": 1.44073,
+      "previous_week_high": 1.44472,
+      "previous_week_low": 1.43233,
       "nearest_ob": {
         "timestamp": "2026-11-20T00:00:00",
         "high": 1.43449,
@@ -574,10 +568,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-30T00:00:00",
-        "top": 1.4402,
-        "bottom": 1.43988,
-        "ce": 1.44004,
+        "timestamp": "2026-12-31T00:00:00",
+        "top": 1.4462,
+        "bottom": 1.44433,
+        "ce": 1.445265,
         "kind": "bullish",
         "filled": false
       },
@@ -686,35 +680,35 @@
       "draw_on_liquidity": "BSL at 1.44811",
       "key_poi_label": "Bullish OB D1: 1.42992\u20131.43449",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, USDCAD is showing a bullish bias with hh+hl (bullish) \u2013 hh:4 hl:3. Price is currently above equilibrium (1.43961), placing it in a premium zone. Previous day high is 1.44433 and previous day low is 1.43960. Market structure: Price between swing high 1.44811 and swing low 1.43111. There is an unmitigated bullish order block between 1.42992 and 1.43449 - a key POI for potential reaction. The draw on liquidity is: BSL at 1.44811. Overall, the daily bias for USDCAD is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, USDCAD is showing a bullish bias with hh+hl (bullish) \u2013 hh:4 hl:3. Price is currently above equilibrium (1.43961), placing it in a premium zone. Previous day high is 1.44472 and previous day low is 1.44073. Market structure: Price between swing high 1.44811 and swing low 1.43111. There is an unmitigated bullish order block between 1.42992 and 1.43449 - a key POI for potential reaction. The draw on liquidity is: BSL at 1.44811. Overall, the daily bias for USDCAD is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
     },
     {
       "symbol": "USDCHF",
-      "current_price": 0.87079,
+      "current_price": 0.87434,
       "weekly_bias": "Bullish",
       "daily_bias": "Bullish",
       "structure_label": "HH+HL (Bullish) \u2013 HH:4 HL:2",
-      "last_bos": "Price between swing high 0.87381 and swing low 0.86130",
+      "last_bos": "Bullish BOS \u2013 close broke swing high 0.87381",
       "swing_high": 0.87381,
       "swing_low": 0.8613,
       "equilibrium": 0.867555,
       "premium_discount": "Premium",
-      "previous_day_high": 0.86908,
-      "previous_day_low": 0.86632,
-      "previous_week_high": 0.86929,
-      "previous_week_low": 0.8613,
+      "previous_day_high": 0.87405,
+      "previous_day_low": 0.86844,
+      "previous_week_high": 0.87405,
+      "previous_week_low": 0.86143,
       "nearest_ob": {
-        "timestamp": "2026-11-18T00:00:00",
-        "high": 0.84357,
-        "low": 0.84,
+        "timestamp": "2026-12-16T00:00:00",
+        "high": 0.87325,
+        "low": 0.867,
         "kind": "bullish",
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-29T00:00:00",
-        "top": 0.86632,
-        "bottom": 0.86601,
-        "ce": 0.866165,
+        "timestamp": "2026-12-30T00:00:00",
+        "top": 0.86844,
+        "bottom": 0.86764,
+        "ce": 0.86804,
         "kind": "bullish",
         "filled": false
       },
@@ -820,15 +814,15 @@
           "equal": false
         }
       ],
-      "draw_on_liquidity": "BSL at 0.87381",
-      "key_poi_label": "Bullish OB D1: 0.84000\u20130.84357",
+      "draw_on_liquidity": "No clear liquidity draw identified",
+      "key_poi_label": "Bullish OB D1: 0.86700\u20130.87325",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, USDCHF is showing a bullish bias with hh+hl (bullish) \u2013 hh:4 hl:2. Price is currently above equilibrium (0.86755), placing it in a premium zone. Previous day high is 0.86908 and previous day low is 0.86632. Market structure: Price between swing high 0.87381 and swing low 0.86130. There is an unmitigated bullish order block between 0.84000 and 0.84357 - a key POI for potential reaction. The draw on liquidity is: BSL at 0.87381. Overall, the daily bias for USDCHF is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, USDCHF is showing a bullish bias with hh+hl (bullish) \u2013 hh:4 hl:2. Price is currently above equilibrium (0.86755), placing it in a premium zone. Previous day high is 0.87405 and previous day low is 0.86844. Market structure: Bullish BOS \u2013 close broke swing high 0.87381. There is an unmitigated bullish order block between 0.86700 and 0.87325 - a key POI for potential reaction. The draw on liquidity is: No clear liquidity draw identified. Overall, the daily bias for USDCHF is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
     },
     {
       "symbol": "USDJPY",
-      "current_price": 162.654999,
-      "weekly_bias": "Neutral",
+      "current_price": 162.550003,
+      "weekly_bias": "Bearish",
       "daily_bias": "Bullish",
       "structure_label": "HH+HL (Bullish) \u2013 HH:4 HL:5",
       "last_bos": "Price between swing high 162.90300 and swing low 160.78200",
@@ -836,10 +830,10 @@
       "swing_low": 160.781998,
       "equilibrium": 161.842499,
       "premium_discount": "Premium",
-      "previous_day_high": 162.785004,
-      "previous_day_low": 162.119003,
-      "previous_week_high": 162.024002,
-      "previous_week_low": 161.382996,
+      "previous_day_high": 162.882996,
+      "previous_day_low": 162.220001,
+      "previous_week_high": 162.903,
+      "previous_week_low": 161.737,
       "nearest_ob": {
         "timestamp": "2026-12-15T00:00:00",
         "high": 162.082993,
@@ -848,10 +842,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-28T00:00:00",
-        "top": 162.552002,
-        "bottom": 162.024002,
-        "ce": 162.288002,
+        "timestamp": "2026-12-01T00:00:00",
+        "top": 160.524002,
+        "bottom": 159.764008,
+        "ce": 160.144005,
         "kind": "bullish",
         "filled": false
       },
@@ -960,11 +954,11 @@
       "draw_on_liquidity": "BSL at 162.90300",
       "key_poi_label": "Bullish OB D1: 161.73000\u2013162.08299",
       "confidence": 5,
-      "narrative": "On the weekly timeframe, USDJPY is showing a neutral bias with hh+hl (bullish) \u2013 hh:4 hl:5. Price is currently above equilibrium (161.84250), placing it in a premium zone. Previous day high is 162.78500 and previous day low is 162.11900. Market structure: Price between swing high 162.90300 and swing low 160.78200. There is an unmitigated bullish order block between 161.73000 and 162.08299 - a key POI for potential reaction. The draw on liquidity is: BSL at 162.90300. Overall, the daily bias for USDJPY is bullish (moderate, 5/10). Look for buys from discount POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, USDJPY is showing a bearish bias with hh+hl (bullish) \u2013 hh:4 hl:5. Price is currently above equilibrium (161.84250), placing it in a premium zone. Previous day high is 162.88300 and previous day low is 162.22000. Market structure: Price between swing high 162.90300 and swing low 160.78200. There is an unmitigated bullish order block between 161.73000 and 162.08299 - a key POI for potential reaction. The draw on liquidity is: BSL at 162.90300. Overall, the daily bias for USDJPY is bullish (moderate, 5/10). Look for buys from discount POIs during London or NY killzone."
     },
     {
       "symbol": "DXY",
-      "current_price": 107.136002,
+      "current_price": 107.440002,
       "weekly_bias": "Bullish",
       "daily_bias": "Bullish",
       "structure_label": "HH+HL (Bullish) \u2013 HH:4 HL:4",
@@ -975,8 +969,8 @@
       "premium_discount": "Premium",
       "previous_day_high": 107.019997,
       "previous_day_low": 106.699997,
-      "previous_week_high": 106.480003,
-      "previous_week_low": 105.970001,
+      "previous_week_high": 107.510002,
+      "previous_week_low": 106.059998,
       "nearest_ob": {
         "timestamp": "2026-12-15T05:00:00",
         "high": 106.110001,
@@ -985,10 +979,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-30T05:00:00",
-        "top": 106.889,
-        "bottom": 106.830002,
-        "ce": 106.859501,
+        "timestamp": "2026-12-29T05:00:00",
+        "top": 106.699997,
+        "bottom": 106.480003,
+        "ce": 106.59,
         "kind": "bullish",
         "filled": false
       },
@@ -1096,7 +1090,7 @@
     },
     {
       "symbol": "SPX500",
-      "current_price": 7331.439941,
+      "current_price": 7265.609863,
       "weekly_bias": "Bullish",
       "daily_bias": "Bullish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:4 LL:4",
@@ -1105,10 +1099,10 @@
       "swing_low": 6885.910156,
       "equilibrium": 7161.25,
       "premium_discount": "Premium",
-      "previous_day_high": 7418.029785,
-      "previous_day_low": 7376.740234,
-      "previous_week_high": 7436.589844,
-      "previous_week_low": 7277.359863,
+      "previous_day_high": 7401.700195,
+      "previous_day_low": 7300.640137,
+      "previous_week_high": 7422.549805,
+      "previous_week_low": 7217.919922,
       "nearest_ob": {
         "timestamp": "2026-11-20T05:00:00",
         "high": 7198.669922,
@@ -1117,10 +1111,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-18T05:00:00",
-        "top": 7316.620117,
-        "bottom": 7198.5,
-        "ce": 7257.560059,
+        "timestamp": "2026-12-17T05:00:00",
+        "top": 7181.060059,
+        "bottom": 6993.77002,
+        "ce": 7087.415039,
         "kind": "bullish",
         "filled": false
       },
@@ -1229,11 +1223,11 @@
       "draw_on_liquidity": "BSL (EQH) at 7427.35986",
       "key_poi_label": "Bullish OB D1: 6882.66016\u20137198.66992",
       "confidence": 8,
-      "narrative": "On the weekly timeframe, SPX500 is showing a bullish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently above equilibrium (7161.25000), placing it in a premium zone. Previous day high is 7418.02979 and previous day low is 7376.74023. Market structure: Price between swing high 7436.58984 and swing low 6885.91016. There is an unmitigated bullish order block between 6882.66016 and 7198.66992 - a key POI for potential reaction. The draw on liquidity is: BSL (EQH) at 7427.35986. Overall, the daily bias for SPX500 is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
+      "narrative": "On the weekly timeframe, SPX500 is showing a bullish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently above equilibrium (7161.25000), placing it in a premium zone. Previous day high is 7401.70020 and previous day low is 7300.64014. Market structure: Price between swing high 7436.58984 and swing low 6885.91016. There is an unmitigated bullish order block between 6882.66016 and 7198.66992 - a key POI for potential reaction. The draw on liquidity is: BSL (EQH) at 7427.35986. Overall, the daily bias for SPX500 is bullish (high-confidence, 8/10). Look for buys from discount POIs during London or NY killzone."
     },
     {
       "symbol": "XAUUSD",
-      "current_price": 3564.0,
+      "current_price": 3596.699951,
       "weekly_bias": "Bearish",
       "daily_bias": "Bearish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:4 LL:4",
@@ -1244,8 +1238,8 @@
       "premium_discount": "Discount",
       "previous_day_high": 3583.0,
       "previous_day_low": 3524.699951,
-      "previous_week_high": 3708.0,
-      "previous_week_low": 3581.600098,
+      "previous_week_high": 3659.899902,
+      "previous_week_low": 3519.399902,
       "nearest_ob": {
         "timestamp": "2026-10-27T04:00:00",
         "high": 4079.399902,
@@ -1254,10 +1248,10 @@
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-29T05:00:00",
-        "top": 3594.100098,
-        "bottom": 3583.0,
-        "ce": 3588.550049,
+        "timestamp": "2026-11-12T05:00:00",
+        "top": 3989.600098,
+        "bottom": 3927.199951,
+        "ce": 3958.400024,
         "kind": "bearish",
         "filled": false
       },
@@ -1370,7 +1364,7 @@
     },
     {
       "symbol": "XAGUSD",
-      "current_price": 42.209999,
+      "current_price": 42.442001,
       "weekly_bias": "Bearish",
       "daily_bias": "Bearish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:5 LL:4",
@@ -1381,8 +1375,8 @@
       "premium_discount": "Discount",
       "previous_day_high": 41.535,
       "previous_day_low": 40.273998,
-      "previous_week_high": 42.715,
-      "previous_week_low": 40.759998,
+      "previous_week_high": 42.610001,
+      "previous_week_low": 40.273998,
       "nearest_ob": {
         "timestamp": "2026-12-15T05:00:00",
         "high": 42.938,
@@ -1507,32 +1501,32 @@
     },
     {
       "symbol": "USOIL",
-      "current_price": 80.709999,
+      "current_price": 80.870003,
       "weekly_bias": "Bullish",
-      "daily_bias": "Neutral",
+      "daily_bias": "Bullish",
       "structure_label": "LH+LL (Bearish) \u2013 LH:4 LL:4",
       "last_bos": "Price between swing high 85.08000 and swing low 75.57000",
       "swing_high": 85.080002,
       "swing_low": 75.57,
       "equilibrium": 80.325001,
-      "premium_discount": "Equilibrium",
+      "premium_discount": "Premium",
       "previous_day_high": 78.849998,
       "previous_day_low": 76.18,
-      "previous_week_high": 85.080002,
-      "previous_week_low": 80.239998,
+      "previous_week_high": 82.18,
+      "previous_week_low": 76.18,
       "nearest_ob": {
-        "timestamp": "2026-08-03T04:00:00",
-        "high": 81.300003,
-        "low": 78.43,
-        "kind": "bearish",
+        "timestamp": "2026-12-15T05:00:00",
+        "high": 78.050003,
+        "low": 75.57,
+        "kind": "bullish",
         "mitigated": false
       },
       "nearest_fvg": {
-        "timestamp": "2026-12-29T05:00:00",
-        "top": 79.349998,
-        "bottom": 78.849998,
-        "ce": 79.099998,
-        "kind": "bearish",
+        "timestamp": "2026-07-13T04:00:00",
+        "top": 77.839996,
+        "bottom": 73.160004,
+        "ce": 75.5,
+        "kind": "bullish",
         "filled": false
       },
       "liquidity_levels": [
@@ -1637,10 +1631,10 @@
           "equal": false
         }
       ],
-      "draw_on_liquidity": "SSL at 79.62000",
-      "key_poi_label": "Bearish OB D1: 78.43000\u201381.30000",
-      "confidence": 3,
-      "narrative": "On the weekly timeframe, USOIL is showing a bullish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently above equilibrium (80.32500), placing it in a equilibrium zone. Previous day high is 78.85000 and previous day low is 76.18000. Market structure: Price between swing high 85.08000 and swing low 75.57000. There is an unmitigated bearish order block between 78.43000 and 81.30000 - a key POI for potential reaction. The draw on liquidity is: SSL at 79.62000. Overall, the daily bias for USOIL is neutral (low-confidence, 3/10). No clear directional bias - wait for a structural shift or liquidity sweep."
+      "draw_on_liquidity": "BSL at 84.61000",
+      "key_poi_label": "Bullish OB D1: 75.57000\u201378.05000",
+      "confidence": 7,
+      "narrative": "On the weekly timeframe, USOIL is showing a bullish bias with lh+ll (bearish) \u2013 lh:4 ll:4. Price is currently above equilibrium (80.32500), placing it in a premium zone. Previous day high is 78.85000 and previous day low is 76.18000. Market structure: Price between swing high 85.08000 and swing low 75.57000. There is an unmitigated bullish order block between 75.57000 and 78.05000 - a key POI for potential reaction. The draw on liquidity is: BSL at 84.61000. Overall, the daily bias for USOIL is bullish (high-confidence, 7/10). Look for buys from discount POIs during London or NY killzone."
     }
   ]
 }
